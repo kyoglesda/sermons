@@ -19,13 +19,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Christianity &amp; Seventh-day Adventist" />
     <item>
+      <guid isPermaLink="false">20c6399d-629d-4c0b-8f23-3bec9f0fee63</guid>
+      <title>Harold Hardy - Reverence</title>
+      <itunes:title>Harold Hardy - Reverence</itunes:title>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 11:00:00 +1100</pubDate>
+      <a10:updated>2026-12-12T01:53:57.726Z</a10:updated>
+      <enclosure url="https://drive.google.com/uc?id=1nK6mfhSAjlElKNgMqjP29EarLfSwGuLZ" type="audio/mpeg" length="29656126"></enclosure>
+      <itunes:duration>1853</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">ef0e6f22-c779-40c1-b425-8a6c8bc1d54c</guid>
       <title>Adam Cinzio - 50 Year Church Anniversary</title>
       <itunes:title>Adam Cinzio - 50 Year Church Anniversary</itunes:title>
-      <description></description>
+      <description />
       <pubDate>Sat, 5 Dec 2026 11:00:00 +1100</pubDate>
       <a10:updated>2026-12-05T06:06:03.730Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1_GN-0QCqTTy6pitF9wwfp9jUftu4vWsg" type="audio/mpeg" length="10822467"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=1_GN-0QCqTTy6pitF9wwfp9jUftu4vWsg" type="audio/mpeg" length="10822467" />
       <itunes:duration>676</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
