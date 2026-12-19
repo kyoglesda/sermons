@@ -19,13 +19,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Christianity &amp; Seventh-day Adventist" />
     <item>
+      <guid isPermaLink="false">cbd06797-f5bc-41dd-ba5e-8bee942a9bbf</guid>
+      <title>Kyogle Church - Christmas Service</title>
+      <itunes:title>Kyogle Church - Christmas Service</itunes:title>
+      <description>Kyogle church presents a Christmas service with varying readings, congregational songs, and special items.</description>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 +1100</pubDate>
+      <a10:updated>2026-12-19T01:56:38.846Z</a10:updated>
+      <enclosure url="https://drive.google.com/uc?id=13rtnDJYUVHIqbotbwGv7B8SAxMLTlANN" type="audio/mpeg" length="56456504"></enclosure>
+      <itunes:duration>3528</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">20c6399d-629d-4c0b-8f23-3bec9f0fee63</guid>
       <title>Harold Hardy - Reverence</title>
       <itunes:title>Harold Hardy - Reverence</itunes:title>
-      <description></description>
+      <description />
       <pubDate>Sat, 12 Dec 2026 11:00:00 +1100</pubDate>
       <a10:updated>2026-12-12T01:53:57.726Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1nK6mfhSAjlElKNgMqjP29EarLfSwGuLZ" type="audio/mpeg" length="29656126"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=1nK6mfhSAjlElKNgMqjP29EarLfSwGuLZ" type="audio/mpeg" length="29656126" />
       <itunes:duration>1853</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
